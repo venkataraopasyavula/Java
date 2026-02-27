@@ -1,5 +1,5 @@
 
-<img width="940" height="528" alt="image" src="https://github.com/user-attachments/assets/51eb4d8f-8dfa-4173-81bc-6c18a8f3094a" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/74ab6b5c-e268-4cbb-8745-87290a3deee6" />
 
  
 ArrayList is backed by a dynamic array, LinkedList is internally implemented as a Doubly Linked List. 
